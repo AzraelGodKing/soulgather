@@ -33,6 +33,7 @@ never extend an existing bullet. Per-version design notes stay in `README.md`.
 - The 30 doubling cost functions and 8 capped Remembrance costs in `js/edicts.js` are generated from `GEOMETRIC_COST_BASE` and `CAPPED_COST_MAX`; every export returns the same values.
 - The Favor and Remembrance shop buyers in `js/prestige.js` are declared in `FAVOR_UPGRADES` and `REMEMBRANCE_UPGRADES`; a differential of all 67 buyers matches the previous code.
 - Tooling: CI fails on AI-tool trailers in commit messages (`check-trailers.mjs`); existing history was cleaned of them.
+- Tooling: `generate-fixture.mjs` stamps legacy `bonus*` keys on the JSON after `serializeState` (FIELDS never emits them); re-running it no longer drops the keys Test 15 migrates.
 
 ## v6.10.0
 
