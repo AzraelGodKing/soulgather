@@ -369,7 +369,7 @@
   function clickPower() {
     return E.clickPower(
       state.wellDepth, rateMult(), veilActive(), tollActive(),
-      knellActive(), state.hollowStacks
+      knellActive()
     );
   }
 
@@ -389,7 +389,7 @@
       state.emberLevel, nightActive(), hymnActive(),
       state.bindingTollLevel, rm,
       state.wellDraws, state.wellDepth, veilActive(), tollActive(),
-      knellActive(), state.hollowStacks
+      knellActive()
     );
   }
 

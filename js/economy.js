@@ -802,11 +802,10 @@
 
   function soulsPerSec(shades, siphonLevel, aspect, lanterns, emberLevel,
                        nightActive, hymnActive, bindingTollLevel, rm,
-                       wellDraws, wellDepth, veilActive, tollActive, knellActive,
-                       hollowStacks) {
+                       wellDraws, wellDepth, veilActive, tollActive, knellActive) {
     var rate = shadeSoulsPerSec(shades, siphonLevel, aspect, lanterns, emberLevel,
                                 nightActive, hymnActive, bindingTollLevel, rm);
-    if (wellDraws) rate = N.add(rate, clickPower(wellDepth, rm, veilActive, tollActive, knellActive, hollowStacks));
+    if (wellDraws) rate = N.add(rate, clickPower(wellDepth, rm, veilActive, tollActive, knellActive));
     return rate;
   }
 
@@ -858,7 +857,7 @@
     );
   }
 
-  function clickPower(wellDepth, rm, veilActive, tollActive, knellActive, hollowStacks) {
+  function clickPower(wellDepth, rm, veilActive, tollActive, knellActive) {
     return N.mul(
       N.mul(
         N.mul(
